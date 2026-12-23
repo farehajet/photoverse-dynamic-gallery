@@ -4,9 +4,9 @@ PhotoVerse is a dynamic photo gallery application built using HTML, CSS, and Jav
 
 # Project Preview
 
-![PhotoVerse Preview 1](./PhotoVerse%20-%20Dynamic%20Photo%20Gallery%20preview.png)
+![PhotoVerse Preview 1](./PhotoVerse%20%E2%80%93%20Dynamic%20Photo%20Gallery%20preview.png)
 
-![PhotoVerse Preview 2](./PhotoVerse%20-%20Dynamic%20Photo%20Gallery%20preview2.png)
+![PhotoVerse Preview 2](./PhotoVerse%20%E2%80%93%20Dynamic%20Photo%20Gallery%20priview2.png)
 
 # Features
 
