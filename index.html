@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PhotoVerse - Dynamic Gallery</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="logo">Photo<span>Verse.</span></div>
+        <p>Explore the world through pictures</p>
+    </header>
+
+    <main class="container">
+
+        <section class="hero">
+            <h1>Discover Amazing Photos</h1>
+            <p>Explore, search and discover beautiful images.</p>
+
+            <div class="search-box">
+                <input
+                    type="search"
+                    id="searchInput"
+                    placeholder="Search photos by title..."
+                >
+            </div>
+        </section>
+
+        <section class="gallery-section">
+
+            <div class="gallery-heading">
+                <div>
+                    <h2>Photo Gallery</h2>
+                    <p>Explore our collection</p>
+                </div>
+
+                <select id="albumFilter">
+                    <option value="all">All Albums</option>
+                    <option value="1">Album 1</option>
+                    <option value="2">Album 2</option>
+                    <option value="3">Album 3</option>
+                </select>
+            </div>
+
+            <div id="album" class="album-grid">
+                <!-- API photos will appear here -->
+            </div>
+
+            <div id="pagination" class="pagination">
+                <!-- Pagination buttons will appear here -->
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 PhotoVerse. Built with JavaScript & API.</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

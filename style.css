@@ -1,0 +1,267 @@
+
+/*GLOBAL CSS*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f5f7fb;
+    color: #202938;
+}
+
+/* HEADER */
+
+.header {
+    width: 100%;
+    padding: 20px 35px;
+    background: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+    color: #202938;
+}
+
+.logo span {
+    color: #536dfe;
+}
+
+.header p {
+    font-size: 13px;
+    color: #7b8494;
+    margin-top: 5px;
+}
+
+/*MAIN CONTAINER*/
+
+.container {
+    width: 100%;
+    max-width: none;
+    padding: 30px 35px;
+    margin: auto;
+}
+
+/* HERO SECTION */
+
+.hero {
+    width: 100%;
+    padding: 65px 20px;
+    text-align: center;
+    background: linear-gradient(
+        135deg,
+        #e8edff,
+        #f5f7ff
+    );
+    border-radius: 15px;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 15px;
+    color: #6b7280;
+    margin-bottom: 25px;
+}
+
+/* SEARCH BOX */
+
+.search-box input {
+    width: 100%;
+    max-width: 550px;
+    padding: 15px 18px;
+    font-size: 15px;
+    border: 1px solid #d7dce5;
+    border-radius: 8px;
+    outline: none;
+    background: #ffffff;
+}
+
+.search-box input:focus {
+    border-color: #536dfe;
+    box-shadow: 0 0 5px rgba(83, 109, 254, 0.2);
+}
+
+/* GALLERY HEADING */
+
+.gallery-heading {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.gallery-heading h2 {
+    font-size: 26px;
+    margin-bottom: 7px;
+}
+
+.gallery-heading p {
+    color: #858c99;
+    font-size: 14px;
+}
+
+.gallery-heading select {
+    padding: 12px 16px;
+    border: 1px solid #d7dce5;
+    border-radius: 7px;
+    background: #ffffff;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+/* PHOTO GRID */
+
+#album {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 22px;
+    align-items: start;
+}
+
+/* PHOTO CARD */
+
+#album > div {
+    width: 100%;
+    min-width: 0;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    border-radius: 12px;
+    overflow: hidden;
+    padding-bottom: 12px;
+    transition: 0.3s ease;
+}
+
+#album > div:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* CARD TEXT */
+
+#album h2 {
+    font-size: 13px;
+    padding: 10px 12px 4px;
+    line-height: 1.5;
+    overflow-wrap: anywhere;
+}
+
+/* CARD IMAGES */
+
+#album img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+    display: block;
+}
+
+/* PAGINATION */
+
+.pagination {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+    margin: 40px 0;
+}
+
+.pagination button {
+    padding: 10px 15px;
+    border: 1px solid #d7dce5;
+    border-radius: 6px;
+    background: #ffffff;
+    color: #202938;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.pagination button:hover {
+    background: #536dfe;
+    color: white;
+}
+
+.pagination button.active {
+    background: #536dfe;
+    color: white;
+    border-color: #536dfe;
+}
+
+.pagination button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+    padding: 25px;
+    background: #ffffff;
+    text-align: center;
+    color: #858c99;
+    font-size: 13px;
+    border-top: 1px solid #e5e7eb;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1200px) {
+
+    #album {
+        grid-template-columns: repeat(4, 1fr);
+    }
+
+}
+
+@media (max-width: 950px) {
+
+    #album {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+}
+
+@media (max-width: 650px) {
+
+    .container {
+        padding: 20px 15px;
+    }
+
+    #album {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 26px;
+    }
+
+    .gallery-heading {
+        align-items: flex-start;
+        gap: 15px;
+        flex-direction: column;
+    }
+
+}
+
+@media (max-width: 400px) {
+
+    #album {
+        grid-template-columns: 1fr;
+    }
+
+}
